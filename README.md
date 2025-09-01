@@ -9,4 +9,4 @@ Below are screenshots showing the app icon and launch screen configuration in Xc
 ![App Icons and Launch Screen Settings](screenshots/launch.png)
 
 ### App Icon on Device Home Screen
-![Quiz App Icon on Device](screenshots/icon.png)
+<img src="screenshots/icon.png" alt="Quiz App Icon on Device" width="200"/>
